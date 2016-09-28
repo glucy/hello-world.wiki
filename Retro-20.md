@@ -16,9 +16,11 @@
 
 ### Photos
 
+<img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152644.jpg width=450 />
+
 |  MAD  |  SAD  |  GLAD  |
 |  ---  |  ---  |  ----  |
-| ![Mad](https://github.com/glucy/hello-world/blob/master/IMG_20160928_152659.jpg =75x100) |       |        |
+| <img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152659.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152705.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152714.jpg width=300 /> |
 
 ---
 
@@ -44,13 +46,20 @@
 
 ### Rate the Sprint & Rate the Retro
 
-| Rate the Sprint | Rate the Retro |
-| ---             | ---            |
-|                 |                |
+<img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152944.jpg width=300 />
+
+| Score | Rate the Sprint | Rate the Retro |
+| ---   | ---             | ---            |
+| 5     | 1               | 5              |
+| 4     | 4               |                |
+| 3     |                 |                |
+| 2     |                 |                |
+| 1     |                 |                |
 
 ---
 
 ### Actions:
-    * Investigate moving to Git [AB/CD]
-    * Give at 1 week notice to hosting co [XY]
-    * Keep being awesome! [All]
+* Local / Belfast based CAF storage
+* Better defined stories
+* High level picture & overall project context / business use discussions
+* Focused meetings
