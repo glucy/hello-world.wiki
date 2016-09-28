@@ -1,6 +1,6 @@
-## Red Team Retrospective for Sprint 20
+## Red Team - Retrospective for Sprint 20
 
-### Today's Retro Theme: Mad, Sad, Glad
+### Retro Theme: Mad, Sad, Glad
 
 ---
 
@@ -90,6 +90,7 @@ Entire Board  |  MAD  |  SAD  |  GLAD  |
 ---
 
 ### Rate the Sprint & Rate the Retro
+
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;border-color:#ccc;}
 .tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:#ccc;color:#333;background-color:#fff;}
@@ -136,7 +137,8 @@ Entire Board  |  MAD  |  SAD  |  GLAD  |
 ---
 
 ### Actions:
+
 * Local / Belfast based CAF storage
 * Better defined stories
-* High level picture & overall project context / business use discussions
-* Focused meetings
+* High level picture, overall project put in context. Business use cases
+* Focused meetings, avoid going off in tangents
