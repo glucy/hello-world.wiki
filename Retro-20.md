@@ -1,6 +1,6 @@
 ## Red Team Retrospective for Sprint 20
 
-### Today's Retro: Mad | Sad | Glad
+### Today's Retro Theme: Mad, Sad, Glad
 
 ---
 
@@ -16,45 +16,122 @@
 
 ### Photos
 
-<img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152644.jpg width=450 />
-
-|  MAD  |  SAD  |  GLAD  |
-|  ---  |  ---  |  ----  |
-| <img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152659.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152705.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152714.jpg width=300 /> |
+Entire Board  |  MAD  |  SAD  |  GLAD  |
+|     ---     |  ---  |  ---  |  ----  |
+| <img src=https://github.com/glucy/hello-world/blob/master/redTeam/images/retros/retro20/IMG_20160928_152644.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/redTeam/images/retros/retro20/IMG_20160928_152659.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/redTeam/images/retros/retro20/IMG_20160928_152705.jpg width=300 /> | <img src=https://github.com/glucy/hello-world/blob/master/redTeam/images/retros/retro20/IMG_20160928_152714.jpg width=300 /> |
 
 ---
 
 ### Comments
 
-|  MAD  |  SAD  |  GLAD  |
-| --- | --- | ---- |
-| Team member's work criticized & consequence on Sprint Planning | Bug fix took longer than it should have cause of container | Got 1st piece of work |
-| Build machine congestion | Difficulty & time setting up extra box | V. helpful team |
-| Lack of prep. before planning meetings | Splitting of QA commitments – unbalanced at times | Have good support from team |
-| HP Proxy | Couldn’t individually test my Jira, it depended on handler, I never ran it all through | Functionality was well understood |
-| Story points being dissolved into the ether | Logic change for converter moved to worker | Communication was good QA + Dev |
-| Testing module held back QA of Handlers and Converters | Late night working at home | Skilling up in new area |
-| Remembered 1 additional day of leave after sprint commitments | Working late into evening to keep on track | Experience in new areas of development | |
-| Container being slow to build | Working additional time in evenings | Team have a positive attitude |
-| Only able to test right at the end | Sprint Planning | Both stories got completed |
-| RabbitMQ issue | Some meetings lasting longer than expected | All Jiras completed on time |
-| CAF Storage = time waster | Sprint burndown complete |
-| CAF Storage going down | Scrum practices not fully adhered to | Team pulled together to get stuff finished, code review late on Monday night | |
-| CAF Storage, CAF Storage, CAF Storage | | |
+<table class="tg">
+  <tr>
+    <th class="tg-huad">MAD</th>
+    <th class="tg-fqpo">SAD</th>
+    <th class="tg-lkh3">GLAD</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">
+		<ul>
+			<li>Team member's work criticized & consequence on Sprint Planning</li>
+			<li>Build machine congestion</li>
+			<li>Lack of prep. before planning meetings</li>
+			<li>HP Proxy</li>
+			<li>Story points being dissolved into the ether</li>
+			<li>Testing module held back QA of Handlers and Converters</li>
+			<li>Remembered 1 additional day of leave after sprint commitments</li>
+			<li>Container being slow to build</li>
+			<li>Only able to test right at the end</li>
+			<li>RabbitMQ issue</li>
+			<li>CAF Storage = time waster</li>
+			<li>CAF Storage going down</li>
+			<li>CAF Storage, CAF Storage, CAF Storage</li>
+		</ul>
+	</td>
+    <td class="tg-031e">
+		<ul>
+			<li>Bug fix took longer than it should have cause of container</li>
+			<li>Difficulty & time setting up extra box</li>
+			<li>Splitting of QA commitments – unbalanced at times</li>
+			<li>Couldn’t individually test my Jira, it depended on handler, I never ran it all through</li>
+			<li>Logic change for converter moved to worker</li>
+			<li>Late night working at home</li>
+			<li>Working late into evening to keep on track</li>
+			<li>Working additional time in evenings</li>
+			<li>Sprint Planning</li>
+			<li>Some meetings lasting longer than expected</li>
+			<li>Sprint burndown complete</li>
+			<li>Scrum practices not fully adhered to</li>
+		</ul>
+	</td>
+    <td class="tg-031e">
+		<ul>
+			<li>Got 1st piece of work</li>
+			<li>V. helpful team</li>
+			<li>Have good support from team</li>
+			<li>Functionality was well understood</li>
+			<li>Communication was good QA + Dev</li>
+			<li>Skilling up in new area</li>
+			<li>Experience in new areas of development</li>
+			<li>Team have a positive attitude</li>
+			<li>Both stories got completed</li>
+			<li>All Jiras completed on time</li>
+			<li>Team pulled together to get stuff finished, code review late on Monday night</li>
+		</ul>
+	</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"></td>
+    <td class="tg-031e"></td>
+    <td class="tg-031e"></td>
+  </tr>
+</table>
 
 ---
 
 ### Rate the Sprint & Rate the Retro
-
-<img src=https://github.com/glucy/hello-world/blob/master/IMG_20160928_152944.jpg width=300 />
-
-| Score | Rate the Sprint | Rate the Retro |
-| ---   | ---             | ---            |
-| 5     | 1               | 5              |
-| 4     | 4               |                |
-| 3     |                 |                |
-| 2     |                 |                |
-| 1     |                 |                |
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;border-color:#ccc;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:#ccc;color:#333;background-color:#fff;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:#ccc;color:#333;background-color:#f0f0f0;}
+.tg .tg-lkh3{background-color:#9aff99}
+.tg .tg-fqpo{background-color:#cbcefb}
+.tg .tg-huad{background-color:#ffccc9}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-s6z2">Score</th>
+    <th class="tg-s6z2">Rate the Sprint</th>
+    <th class="tg-s6z2">Rate the Retro</th>
+    <th class="tg-yw4l" rowspan="6"><img src=https://github.com/glucy/hello-world/blob/master/redTeam/images/retros/retro20/IMG_20160928_152944.jpg width=300 /></th>
+  </tr>
+  <tr>
+    <td class="tg-baqh">5</td>
+    <td class="tg-baqh">1</td>
+    <td class="tg-baqh">5</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">4</td>
+    <td class="tg-baqh">4</td>
+    <td class="tg-baqh"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">3</td>
+    <td class="tg-baqh"></td>
+    <td class="tg-baqh"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">2</td>
+    <td class="tg-baqh"></td>
+    <td class="tg-baqh"></td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">1</td>
+    <td class="tg-baqh"></td>
+    <td class="tg-baqh"></td>
+  </tr>
+</table>
 
 ---
 
