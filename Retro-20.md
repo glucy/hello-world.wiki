@@ -18,7 +18,7 @@
 
 |  MAD  |  SAD  |  GLAD  |
 |  ---  |  ---  |  ----  |
-| ![Mad](https://github.com/glucy/hello-world/blob/master/IMG_20160928_152659.jpg) |       |        |
+| ![Mad](https://github.com/glucy/hello-world/blob/master/IMG_20160928_152659.jpg =75x100) |       |        |
 
 ---
 
